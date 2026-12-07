@@ -72,10 +72,10 @@ One natural-language interface in front of twelve specialist agents and five eve
 
 ## AFK, a permission layer for Claude Code
 
-Claude Code stalls the moment you walk away from a permission prompt. [AFK](https://github.com/drprockz/AFK) learns how you answer those prompts, decides the safe ones for you, and holds the dangerous ones until you're back.
+Claude Code stalls the moment you walk away from a permission prompt. [AFK](https://github.com/drprockz/afk) learns how you answer those prompts, decides the safe ones for you, and holds the dangerous ones until you're back.
 
 <p align="center">
-  <a href="https://github.com/drprockz/AFK">
+  <a href="https://github.com/drprockz/afk">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/afk-card-dark.svg">
       <source media="(prefers-color-scheme: light)" srcset="assets/afk-card-light.svg">
@@ -116,6 +116,23 @@ Claude Code stalls the moment you walk away from a permission prompt. [AFK](http
     </picture>
   </a>
 </p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg">
+  <img src="assets/divider-dark.svg" width="100%" alt="">
+</picture>
+
+## Also building
+
+Private products, built for my own use or for [Simple Inc](https://simpleinc.in), the freelance agency I run.
+
+- **Radar**: B2B sales intelligence and outreach. It finds prospects, maps their digital footprint and writes the first email.
+- **Shooterista**: multi-tenant SaaS for shooting ranges and clubs. The MCP server above sits on top of it.
+- **Pulse**: a household finance app that tracks spending and net worth from bank and UPI messages read on the phone.
+- **Kshan**: a Jain lunisolar calendar for Android, computed entirely on-device.
+- **Simple Invoice**: invoice management with GST for Simple Inc, with NestJS, Next.js and PostgreSQL.
+- **DRP's Ecosystem**: a personal all-in-one Android app with a unified inbox and local AI, in Kotlin and Jetpack Compose ([site](https://github.com/drprockz/drp-site)).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg">
